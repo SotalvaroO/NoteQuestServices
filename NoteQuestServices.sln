@@ -1,8 +1,42 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "NotesService", "NotesService", "{0ADB0BD0-1416-42F2-9437-FFE82657620F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{DA96FF42-9D3D-4FA9-A9B6-7DF5BD3C5E87}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{AC984F64-5293-45A9-B4B6-9185135C4875}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NoteQuestServices.NotesService.Domain.Core", "NoteQuestServices.NotesService.Domain.Core\NoteQuestServices.NotesService.Domain.Core.csproj", "{2BF60F22-DE60-45D5-AD4E-DA31A549C51D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CommonModule", "CommonModule", "{C2997612-D2AD-466D-A259-1BE6E4FCA55D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{77D40695-ABC2-4162-B54E-F043F35D8F16}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{037F85BB-F4D1-48BB-81DC-31799FCCE8DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NoteQuestServices.CommonModule.Domain.Core", "NoteQuestServices.CommonModule.Domain.Core\NoteQuestServices.CommonModule.Domain.Core.csproj", "{6527B571-48D3-4AAE-8F7A-1645BFA4421E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DA96FF42-9D3D-4FA9-A9B6-7DF5BD3C5E87} = {0ADB0BD0-1416-42F2-9437-FFE82657620F}
+		{AC984F64-5293-45A9-B4B6-9185135C4875} = {DA96FF42-9D3D-4FA9-A9B6-7DF5BD3C5E87}
+		{2BF60F22-DE60-45D5-AD4E-DA31A549C51D} = {AC984F64-5293-45A9-B4B6-9185135C4875}
+		{77D40695-ABC2-4162-B54E-F043F35D8F16} = {C2997612-D2AD-466D-A259-1BE6E4FCA55D}
+		{037F85BB-F4D1-48BB-81DC-31799FCCE8DC} = {77D40695-ABC2-4162-B54E-F043F35D8F16}
+		{6527B571-48D3-4AAE-8F7A-1645BFA4421E} = {037F85BB-F4D1-48BB-81DC-31799FCCE8DC}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BF60F22-DE60-45D5-AD4E-DA31A549C51D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BF60F22-DE60-45D5-AD4E-DA31A549C51D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BF60F22-DE60-45D5-AD4E-DA31A549C51D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BF60F22-DE60-45D5-AD4E-DA31A549C51D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6527B571-48D3-4AAE-8F7A-1645BFA4421E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6527B571-48D3-4AAE-8F7A-1645BFA4421E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6527B571-48D3-4AAE-8F7A-1645BFA4421E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6527B571-48D3-4AAE-8F7A-1645BFA4421E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
